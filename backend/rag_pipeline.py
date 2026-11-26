@@ -1,4 +1,5 @@
 import os
+
 import faiss
 import pickle
 from groq import Groq
@@ -125,7 +126,7 @@ def normal_llm(question):
                 }
             ],
 
-            model="llama-3.1-8b-instant",
+            model="llama3-8b-8192",
             temperature=0.3
         )
 
@@ -163,7 +164,7 @@ def generate_llm_answer(context, question):
                 }
             ],
 
-            model="llama-3.1-8b-instant",
+            model="llama3-8b-8192",
             temperature=0.3
         )
 
